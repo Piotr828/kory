@@ -1,4 +1,0 @@
-title: MODERN PAVILION
-category: COLLEGIATE PROJECTS
-description: Architectural concept exploring natural timber framing, panoramic glazing, and seamless indoor outdoor transitions along a waterfront site.
-extra: Revit, Enscape, Adobe Photoshop | Fall Studio
